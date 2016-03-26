@@ -1,0 +1,1 @@
+Check out Clear_Snake.py game! An interesting game is going out! Add Issues, if you'll find!
